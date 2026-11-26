@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+gunicorn
+flask
+pyjwt
+bcrypt
+pydantic[email]
+requests
+pytest
+httpx
